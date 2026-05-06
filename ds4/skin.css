@@ -23,6 +23,7 @@
 .controller.custom{
     width: var(--width);
     height: var(--height);
+    background-color: black;
 }
 
 /* Triggers */
@@ -97,8 +98,8 @@
 }
 .custom .back, .custom .start{
     border-radius: 18px;
-    height: 100%;
-    width: 30px;
+    width: 65px;
+    height: 30px;
     background-color: var(--unpressed);
 }
 .custom .back.pressed, .custom .start.pressed{
@@ -109,18 +110,6 @@
 }
 .custom .start{
     float: right;
-}
-.custom .meta{
-    position:absolute;
-    left: 380px;
-    top: 90px;
-    background-color:#555;
-    width: 40px;
-    height: 40px;
-    border-radius: 100%;
-}
-.custom .meta.pressed{
-    background-color: var(--pressed);
 }
 
 /* Face buttons */
@@ -253,7 +242,7 @@
     left: calc(calc(calc(var(--width) - var(--stick-gap)) / 2) - var(--stick-size) - var(--stick-well-padding) - var(--stick-well-border-size));
     border-radius: calc(var(--stick-size) + calc(var(--stick-well-padding) * 2));
     border: 5px solid var(--unpressed);
-    background-color: var(--pressed);
+    background-color: black;
 }
 
 .custom .stick{

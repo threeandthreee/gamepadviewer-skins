@@ -16,6 +16,7 @@
 .controller.custom{
     width: var(--width);
     height: var(--height);
+    background-color: black;
 }
 
 /* Shoulder buttons (overlap for increased compatibility) */
