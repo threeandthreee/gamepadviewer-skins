@@ -68,19 +68,19 @@
 .custom .button.pressed{
     background-color: var(--pressed)
 }
-.custom .a{
+.custom .b{
     bottom: 0;
     left: calc(calc(var(--button-size) + var(--button-gap)) / 2);
 }
-.custom .b{
+.custom .a{
     top: calc(calc(var(--button-size) + var(--button-gap)) / 2);
     right: 0px;
 }
-.custom .x{
+.custom .y{
     top: calc(calc(var(--button-size) + var(--button-gap)) / 2);
     left: 0;
 }
-.custom .y{
+.custom .x{
     left: calc(calc(var(--button-size) + var(--button-gap)) / 2);
     top: 0;
 }
